@@ -1,0 +1,2 @@
+#!/bin/bash
+sudo docker run -it --rm --net=host ros:jazzy-ros-base
